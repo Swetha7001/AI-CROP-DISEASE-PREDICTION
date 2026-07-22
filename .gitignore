@@ -1,0 +1,9 @@
+.venv/
+venv/
+_venv/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+plant_disease_prediction_model.h5
+*.h5
